@@ -1,7 +1,5 @@
 URL : localhost:8000/api/login
 
-Middleware : 
-
 Controller : Api\Auth\AuthController
 
 Method : login()
