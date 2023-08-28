@@ -8,7 +8,7 @@ Method : login()
 
 Test : Feature\LoginTest
 
-Method : user_can_login_with_valid_credentials()
+Methods : user_can_login_with_valid_credentials(), user_cannot_login_with_invalid_credentials()
 
 Form Request : LoginRequest
 
